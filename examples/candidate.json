@@ -1,0 +1,8 @@
+{
+  "symbol": "XAUUSD",
+  "start_date": "2024-01-01",
+  "end_date": "2025-01-01",
+  "ea_build": "demo-build-02",
+  "settings_id": "demo-settings-02",
+  "tick_model": "1 minute OHLC"
+}
